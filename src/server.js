@@ -46,7 +46,7 @@ app.get("/api/health", (req, res) => {
 app.use(errorHandler);
 
 // ========== Database Connection ==========
-const PORT = process.env.PORT || 4000;
+const PORT = process.env.PORT || 8080;
 
 mongoose
   .connect(process.env.MONGO_URI, {
